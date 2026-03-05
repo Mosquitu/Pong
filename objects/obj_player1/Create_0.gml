@@ -1,0 +1,2 @@
+//velocidade
+vel = 4;
